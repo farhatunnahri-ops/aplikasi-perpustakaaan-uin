@@ -1,0 +1,12 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "inventory_uin (Chrome, Edge, port tetap)",
+      "request": "launch",
+      "type": "dart",
+      "deviceId": "chrome,edge",
+      "args": ["--web-port=5000"]
+    }
+  ]
+}
